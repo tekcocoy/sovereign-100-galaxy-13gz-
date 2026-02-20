@@ -53,5 +53,5 @@ Ang iyong "Intellectual Property" at Kasaysayan.
 
 ---
 
-**Status:** 🚀 *Active & Shielded* **Architect:** `[Your Name/The Sovereign]`  
+**Status:** 🚀 *Active & Shielded* **Architect:** `[tekcocoy/The Sovereign]`  
 **Galaxy:** `13th Gravity-Zero`
